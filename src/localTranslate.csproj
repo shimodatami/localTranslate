@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><DisableWinExeOutputInference>true</DisableWinExeOutputInference><TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>TranslateHost</AssemblyName><UseWindowsForms>true</UseWindowsForms><Nullable>enable</Nullable>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile><DebugType>none</DebugType>
+    <Authors>shimodatami</Authors><Company>shimodatami</Company><Version>0.1.0</Version>
+    <ApplicationIcon Condition="Exists('mark.ico')">mark.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup><PackageReference Include="System.Speech" Version="8.0.0"/>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WPF" />
+    <EmbeddedResource Include="lexicon.zip" LogicalName="lexicon.zip" />
+    <EmbeddedResource Include="wordnet.zip" LogicalName="wordnet.zip" />
+  </ItemGroup>
+</Project>

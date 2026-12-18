@@ -1,0 +1,11 @@
+gui/target/
+bin/
+obj/
+out/
+.vs/
+*.user
+__pycache__/
+/plan.md
+/src/en_US.txt
+.env
+.env.*
