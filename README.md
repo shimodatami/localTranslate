@@ -2,7 +2,7 @@
 
 英単語や日本語の短い文を選択して **Ctrl+J**。マウスのそばに訳が出て、そのあとに発音・語源・トリビア・例文が続く、Windows 11 向けの常駐辞書です。翻訳も補足の生成も、PC 上の Ollama で行います。
 
-![localTranslate の実画面。左は cypress の英日翻訳と辞書、右上は直接入力、右下はショートカットと補助モデルの設定](docs/screenshots/localTranslate.png)
+![localTranslate の実画面。左は break the ice の訳「場を和ませる」と語源・トリビア・例文、右上は直接入力、右下はショートカットと補助モデルの設定](docs/screenshots/break-the-ice.png)
 
 たとえば **break the ice** の訳は「場を和ませる」。語源の欄では人の間の緊張を氷に見立てた比喩を、トリビアの欄では自己紹介のゲームも砕氷船も **icebreaker** と呼ぶことを紹介します。
 
